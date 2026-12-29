@@ -6,7 +6,7 @@ export default function ReportsView({ report, weekStart, loading }) {
     <div className="card">
       <h2 className="card-title">Utilization Report ({formatGridHeading(weekStart)})</h2>
       <p className="card-subtitle">
-        Mon–Fri working hours. Status: over (&gt;100%), healthy (70%–100%), under (&lt;70%), or on_leave (0 available hours).
+        Mon–Fri breakdown of available hours, booked hours, and capacity status.
       </p>
 
       {loading ? (

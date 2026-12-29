@@ -185,7 +185,7 @@ export default function App() {
           </div>
           <div>
             <h1 className="brand-title">Team Capacity Planner</h1>
-            <p className="brand-sub">MySQL + Node.js API • Role-Based Access Control</p>
+            <p className="brand-sub">Manage people, projects &amp; weekly capacity</p>
           </div>
         </div>
 
@@ -352,12 +352,12 @@ export default function App() {
         )}
       </main>
 
-      <footer className="footer-bar">
-        <span className={`status-dot ${apiOnline ? '' : 'down'}`} />
+      <footer className="footer-bar" role="status" aria-live="polite">
+        <span className={apiOnline ? 'status-dot' : 'status-dot down'} />
         <span>
           {apiOnline
-            ? `Connected to backend API (Node.js/Express) • Database: MySQL (${members.length} members, ${projects.length} projects, ${allocations.length} allocations) • Port 5173`
-            : 'Disconnected from backend API (check that the server is running on port 3000)'}
+            ? `Synced • ${members.length} ${members.length === 1 ? 'member' : 'members'}, ${projects.length} ${projects.length === 1 ? 'project' : 'projects'}, ${allocations.length} ${allocations.length === 1 ? 'allocation' : 'allocations'}`
+            : 'Unable to reach the server. Please check your connection and try again.'}
         </span>
       </footer>
     </div>
