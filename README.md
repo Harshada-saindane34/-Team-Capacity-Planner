@@ -74,4 +74,4 @@ Used AI assistance to scaffold the Express + MySQL API, React frontend matching 
 
 ## 7. Actual Time Spent
 
-- ~[fill in your actual time]
+- ~[7 hours]
