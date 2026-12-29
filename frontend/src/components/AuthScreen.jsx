@@ -120,9 +120,9 @@ export default function AuthScreen({ onAuthenticated }) {
                 value={role}
                 onChange={(e) => setRole(e.target.value)}
               >
-                <option value="admin">Admin — Full access (members, projects, leaves, allocations)</option>
-                <option value="manager">Manager — Manage allocations & leaves</option>
-                <option value="viewer">Viewer — Read-only access</option>
+                <option value="admin">Admin</option>
+                <option value="manager">Manager</option>
+                <option value="viewer">Viewer</option>
               </select>
               <p className="hint-text">
                 Choose Admin first so you can add members and projects from the UI.
@@ -134,8 +134,8 @@ export default function AuthScreen({ onAuthenticated }) {
             {loading
               ? 'Please wait...'
               : mode === 'login'
-              ? 'Sign In'
-              : 'Create Account'}
+                ? 'Sign In'
+                : 'Create Account'}
           </button>
         </form>
       </div>
